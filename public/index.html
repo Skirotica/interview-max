@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interview Max — AI Mock Interview Prep</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">IM</span>
+          <div>
+            <h1>Interview Max</h1>
+            <p class="tagline">Your AI interview coach</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span id="agent-status" class="status-pill" title="Agent status">
+            <span class="dot"></span><span class="label">checking…</span>
+          </span>
+          <button id="star-repo-btn" class="ghost-btn">
+            ★ STAR Stories <span id="star-count" class="badge">0</span>
+          </button>
+          <button id="restart-btn" class="ghost-btn" title="Start over">↻</button>
+        </div>
+      </header>
+
+      <main id="chat" class="chat" aria-live="polite"></main>
+
+      <footer class="composer" id="composer" hidden>
+        <button id="mic-btn" class="icon-btn" title="Speak your answer" hidden>🎙️</button>
+        <textarea
+          id="composer-input"
+          rows="1"
+          placeholder="Type your message…"
+        ></textarea>
+        <button id="send-btn" class="primary-btn">Send</button>
+      </footer>
+    </div>
+
+    <!-- STAR repository drawer -->
+    <div id="star-drawer" class="drawer" hidden>
+      <div class="drawer-header">
+        <h2>★ STAR Story Repository</h2>
+        <button id="star-close" class="icon-btn">✕</button>
+      </div>
+      <div class="drawer-body">
+        <div class="drawer-toolbar">
+          <button id="new-star-btn" class="primary-btn">+ New STAR story</button>
+          <button id="export-all-btn" class="secondary-btn">⬇ Export all (.docx)</button>
+        </div>
+        <div id="star-list" class="star-list"></div>
+      </div>
+    </div>
+    <div id="drawer-backdrop" class="backdrop" hidden></div>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
